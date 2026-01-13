@@ -1,0 +1,18 @@
+@DI_Singleton_Transient_Scoped_HostAddress = https://localhost:7156
+
+GET {{DI_Singleton_Transient_Scoped_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
+
+GET {{DI_Singleton_Transient_Scoped_HostAddress}}/Transient
+
+###
+
+GET {{DI_Singleton_Transient_Scoped_HostAddress}}/Scoped
+
+###
+
+GET {{DI_Singleton_Transient_Scoped_HostAddress}}/Singleton
+
+###
